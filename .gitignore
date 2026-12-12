@@ -1,0 +1,8 @@
+# Only the starter files are eligible for staging by default.
+/*
+!/.gitignore
+!/README.md
+!/demo.py
+!/examples/
+/examples/*
+!/examples/quarterly_revenue.csv
